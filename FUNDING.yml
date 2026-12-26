@@ -1,0 +1,4 @@
+# Activates the Sponsor button across all @farkhanmaul public repositories.
+# Add your GitHub Sponsors username once enrolled at https://github.com/sponsors/accounts
+github: [farkhanmaul]
+custom: ["https://farkhanmaul.id/#contact"]
